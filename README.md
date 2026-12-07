@@ -1,3 +1,5 @@
+<p align="center"><img src=".github/assets/hero.png" alt="Accurova Payment: Client-facing payment details page for Accurova: payment schedule and PayNow details" width="100%"></p>
+
 # accurova-payment
 
 Client-facing payment details page for Accurova: payment schedule and PayNow details. Replaces the Pixieset share gallery that previously held the PayNow QR.
@@ -41,3 +43,18 @@ Then open http://localhost:8000. Opening `index.html` straight from disk also wo
 ## Deploy
 
 Not deployed yet. The intended target is Cloudflare Workers static assets, like the other Accurova static sites; the domain is still to be decided.
+
+## Stack
+
+- One static `index.html`, no build step and no JavaScript dependencies
+- Julian Unified UI tokens (`brand/tokens.css`, managed by tbjsync)
+- Served by Cloudflare Workers static assets at [payment.accurova.com](https://payment.accurova.com)
+
+<!-- tbj:license:start · managed by tbj-brand — edits inside are overwritten -->
+## License
+
+This project is dual licensed.
+
+- **Community Edition** — [GNU Affero General Public License v3 (AGPLv3)](LICENSE). Free to use, modify, and self-host. If you distribute a modified version or run it as a network service, you must make the corresponding source available.
+- **Commercial License** — for organisations that want to embed, modify, or distribute this software without AGPLv3's obligations. See [COMMERCIAL-LICENSE.md](COMMERCIAL-LICENSE.md).
+<!-- tbj:license:end -->

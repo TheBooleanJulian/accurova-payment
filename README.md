@@ -15,6 +15,12 @@ The page leads with a large "Who are you paying?" choice so clients don't pay th
 
 The "After you pay" section (WhatsApp / email confirmation) shows on both tabs.
 
+## Screenshots
+
+Shown with demo payment details. The QR code, UEN and company name in this picture are not real, so do not pay to them.
+
+![Payment page with the payee picker, QR code and UEN](docs/screenshots/payment-page.png)
+
 ## Files
 
 | Path | What |
